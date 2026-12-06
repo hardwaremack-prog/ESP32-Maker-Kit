@@ -164,11 +164,12 @@ if (-not $NoGitHub -and (Have 'git')) {
   } else { Warn 'GitHub CLI not on PATH yet. Open a new window and run:  gh auth login' }
 }
 
-# ---------------------------------------------------------------- 9. cheat sheet + doctor
-Step 9 'Writing cheat sheet and checking everything'
-$sheet = Join-Path ([Environment]::GetFolderPath('Desktop')) 'ESP32 Maker Kit - Cheat Sheet.txt'
-Copy-Item (Join-Path $KitSource 'CHEATSHEET.txt') $sheet -Force -ErrorAction SilentlyContinue
-if (Test-Path $sheet) { Ok "cheat sheet on your Desktop" }
+# ---------------------------------------------------------------- 9. desktop folder + doctor
+Step 9 'Adding the ESP32 Maker Kit folder to your Desktop'
+$deskDir = Join-Path ([Environment]::GetFolderPath('Desktop')) 'ESP32 Maker Kit'
+New-Item -ItemType Directory -Force -Path $deskDir | Out-Null
+Copy-Item (Join-Path $KitSource 'desktop\*') $deskDir -Force -ErrorAction SilentlyContinue
+if (Test-Path (Join-Path $deskDir 'READ ME FIRST.txt')) { Ok "Desktop folder ready: $deskDir" } else { Warn 'Could not create the Desktop folder' }
 & (Join-Path $KitHome 'scripts\kit-doctor.ps1')
 
 Write-Host ""

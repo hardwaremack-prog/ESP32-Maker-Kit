@@ -1,0 +1,22 @@
+ESP32 MAKER KIT - YOUR DESKTOP FOLDER
+=====================================
+
+FIRST TIME
+  1 - Install or Update the Kit   downloads the kit from GitHub and installs
+                                  arduino-cli, PlatformIO, Git, GitHub CLI.
+                                  Run it again any time to update.
+  2 - Check Everything            shows what's installed and working.
+
+EVERY DAY
+  3 - New ESP32 Project           asks for a name and board, makes a starter project.
+  My ESP32 Projects               opens the folder with all your projects.
+  Cheat Sheet                     the commands for build, flash, publish.
+
+AI (OpenClaw + LM Studio)
+  Open LM Studio                  your local models (Qwen4 35B is OpenClaw's main one,
+                                  Qwen3.5 122B is the big brain option).
+  Restart OpenClaw                do this after changing settings or installing the kit.
+  OpenClaw Settings - advanced    opens openclaw.json. Backup: openclaw.json.pre-qwen4
+
+GITHUB
+  ESP32 Maker Kit on GitHub       the kit's home page.

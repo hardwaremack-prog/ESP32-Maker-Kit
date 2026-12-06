@@ -54,7 +54,18 @@ esp32-flash -Path %USERPROFILE%\ESP32-Projects\LightShow -Board heltec-v3 -Monit
 gh-publish  -Path %USERPROFILE%\ESP32-Projects\LightShow -Message "First version" -Pages
 ```
 
-There's also a **cheat sheet** on your Desktop after installing.
+After installing, an **ESP32 Maker Kit** folder on your Desktop has one-click shortcuts:
+
+| Shortcut | What it does |
+|---|---|
+| 1 - Install or Update the Kit | Downloads the latest kit from GitHub and installs it |
+| 2 - Check Everything | Runs `kit-doctor` |
+| 3 - New ESP32 Project | Asks for a name and board, makes a starter project |
+| My ESP32 Projects | Opens your projects folder |
+| Open LM Studio / Restart OpenClaw | For the local-AI side |
+| Cheat Sheet / READ ME FIRST | Quick reference |
+
+You can also grab just that folder: copy `desktop/` to your Desktop and run **1 - Install or Update the Kit**.
 
 ## Use it with OpenClaw
 
@@ -81,7 +92,8 @@ scripts/                     the kit commands (PowerShell)
 bin/                         .cmd shortcuts so the commands work from any terminal
 skills/esp32-maker/SKILL.md  the OpenClaw skill
 examples/blink-heltec-v3/    OLED + LED example for Heltec V3/V4
-CHEATSHEET.txt               copied to your Desktop
+desktop/                     the Desktop shortcut folder
+CHEATSHEET.txt               quick reference
 ```
 
 ## Uninstall
