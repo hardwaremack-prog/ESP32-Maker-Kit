@@ -1,0 +1,40 @@
+ESP32 MAKER KIT - CHEAT SHEET
+=============================
+(open a NEW terminal window after installing so these commands are found)
+
+START A PROJECT
+  esp32-new -Name LightShow -Board heltec-v3
+  esp32-new -Name Weather -Board nodemcu -Type platformio
+
+BUILD (compile only, no board needed)
+  esp32-build -Path C:\Users\YOU\ESP32-Projects\LightShow -Board heltec-v3
+
+FLASH (board plugged in with a data USB cable)
+  esp32-ports                       shows which COM port the board is on
+  esp32-flash -Path ... -Board heltec-v3
+  esp32-flash -Path ... -Board heltec-v3 -Port COM5 -Monitor
+
+PUBLISH TO GITHUB
+  gh-publish -Path ... -Message "First version"          (creates the repo)
+  gh-publish -Path ... -Message "Add OLED screen"        (pushes changes)
+  gh-publish -Path ... -Private                          (private repo)
+  gh-publish -Path ... -Pages                            (turn on GitHub Pages)
+
+CHECK EVERYTHING
+  kit-doctor
+
+BOARDS
+  heltec-v3   Heltec WiFi LoRa 32 V3
+  heltec-v4   Heltec WiFi LoRa 32 V4
+  nodemcu     NodeMCU / generic ESP32
+  esp32-s3    generic ESP32-S3
+  esp32-c3    generic ESP32-C3
+
+ASK OPENCLAW THINGS LIKE
+  "Make a Heltec V3 sketch that shows the time on the OLED, build it until it's clean."
+  "Flash it - the board is plugged in."
+  "Publish it to GitHub as heltec-clock."
+
+UPLOAD TROUBLE?
+  Hold the BOOT/PRG button while it says "Connecting...", try another USB cable
+  (some are charge-only), or another USB port.
