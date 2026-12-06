@@ -1,5 +1,6 @@
 @echo off
 title Restart OpenClaw
+where openclaw >nul 2>nul || (echo OpenClaw is not installed on this PC. & pause & exit /b 1)
 echo Restarting OpenClaw so it picks up new settings and skills...
 call openclaw gateway stop
 timeout /t 3 /nobreak >nul

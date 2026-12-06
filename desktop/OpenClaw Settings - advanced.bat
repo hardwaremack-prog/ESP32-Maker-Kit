@@ -1,3 +1,3 @@
 @echo off
-rem Opens OpenClaw's config in Notepad. A backup from before the Qwen4 switch is openclaw.json.pre-qwen4
+rem Opens OpenClaw's config in Notepad. Make a copy before editing.
 start "" notepad "%USERPROFILE%\.openclaw\openclaw.json"
